@@ -1,4 +1,4 @@
-all: cpu cunvcc llvmcu opencl
+ all: cpu cunvcc llvmcu opencl
 
 CXX=clang++
 CUCC=nvcc
